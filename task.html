@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Movies</title>
+</head>
+
+<body>
+    <div id="stats">Фильмы: {{moviesCount}} | Просмотрено: {{watchedCount}} | Средний Рейтинг {{averageRate}} ★</div>
+    <div id="filter">
+        <button id="Allbutton">Все Фильмы</button>
+        <button id="Truebutton">Просмотренные</button>
+        <button id="Falsebutton">Не Просмотренные</button>
+    </div>
+    <template id="template">
+        <div class="card">
+            <div><img class="poster" src="{{poster}}"></div>
+            <div class="info">
+                <h3>Жанр: {{genre}} | Год: {{year}}</h3>
+                <h2>{{title}}</h2>
+                <h3> ★ Рейтинг: {{rating}}</h3>
+                <h4>{{description}}</h4>
+                <div class="watched">&#128065;</div>
+                <div class="actors">
+                    <h3>Актеры:</h3>
+                    <ul>
+                        {{#actors}}
+                        <li>{{.}}</li>
+                        {{/actors}}
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <div id="output"></div>
+
+</body>
+<script src="mustache.min.js"></script>
+<script src="scripts.js"></script>
+
+</html>

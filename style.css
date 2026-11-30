@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    padding: 30px;
+    background-color: #141929;
+    color: aliceblue;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+#stats {
+    background-color: #272d42;
+    border: 1px solid rgb(115, 120, 160);
+    border-radius: 10px;
+    padding: 18px 24px 18px 24px;
+}
+
+.watched {
+    display: flex;
+    background-color: gray;
+    width: auto;
+    height: auto;
+    padding:5px;
+}
+
+#output {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+#output .card {
+    display: grid;
+    border: 3px solid rgb(115, 120, 160);
+    border-radius: 10px;
+    grid-template-columns: 40% 60%;
+    overflow: hidden;
+}
+
+.poster {
+    width: 90%;
+    height: 100%;
+}
+
+#output .card .info {
+    text-align: justify;
+    padding: 24px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+#output .card .info h2 {
+  font-size:1.5em;
+}
+
+#output .card .info h3 {
+  font-size:1.2em;
+}
+
+#output .card .info h2 {
+  font-size:1em;
+}
+
+.actors {
+    padding-top: 20px;
+}
+
+#filter {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+
+#filter button {
+    background-color: rgb(115, 120, 160);
+    color: aliceblue;
+    border: 1px solid #272d42;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+#filter button:hover {
+    background-color: #272d42;
+}
+
+@media (max-width:1100px) {
+    #output {
+        grid-template-columns: 1fr;
+    }
+    body{}
+}
